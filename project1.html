@@ -70,7 +70,7 @@
         <div class="container">
           <!-- PROJECT HEADING -->
           <div class="project-heading">
-            <span class="project-label"> Featured Project </span>
+            <span class="project-label">Featured Project</span>
 
             <h1>Husky United</h1>
 
@@ -83,14 +83,55 @@
           <!-- ==================================
                TOP TWO-COLUMN LAYOUT
                ================================== -->
-          <div class="project-detail">
-            <!-- LEFT: PROJECT IMAGE -->
-            <div class="project-visual">
-              <img
-                src="imgs/Husky-United.png"
-                alt="Husky United website homepage preview"
-                loading="lazy"
-              />
+          <div class="project-detail hu-project-layout">
+            <!-- LEFT: HUSKY UNITED IMAGE CAROUSEL -->
+            <div
+              class="project-visual hu-carousel"
+              id="hu-carousel"
+              role="region"
+              aria-roledescription="carousel"
+              aria-label="Husky United website previews"
+            >
+              <!-- CAROUSEL IMAGE -->
+              <div class="hu-carousel-frame">
+                <img
+                  id="hu-carousel-image"
+                  src="HU-Photos/husky-login.png"
+                  alt="Husky United sign-in page with account and guest browsing options"
+                />
+              </div>
+
+              <!-- CAROUSEL CONTROLS -->
+              <div class="hu-carousel-controls">
+                <button
+                  class="hu-arrow"
+                  id="hu-prev"
+                  type="button"
+                  aria-label="Previous screenshot"
+                >
+                  &#10094;
+                </button>
+
+                <div class="hu-dots" id="hu-dots"></div>
+
+                <button
+                  class="hu-arrow"
+                  id="hu-next"
+                  type="button"
+                  aria-label="Next screenshot"
+                >
+                  &#10095;
+                </button>
+              </div>
+
+              <!-- IMAGE CAPTION AND PAUSE BUTTON -->
+              <div class="hu-carousel-footer">
+                <span id="hu-caption" aria-live="off"> Sign In — 1 of 7 </span>
+
+                <button id="hu-autoplay" class="hu-autoplay" type="button">
+                  Pause
+                </button>
+              </div>
             </div>
 
             <!-- RIGHT: PROJECT OVERVIEW -->
@@ -122,9 +163,9 @@
                 <li class="tech-item">CSS</li>
                 <li class="tech-item">JavaScript</li>
                 <li class="tech-item">Firebase</li>
-                <li class="tech-item">Google Maps API</li>
+                <li class="tech-item">Leaflet.js</li>
+                <li class="tech-item">OpenStreetMap</li>
               </ul>
-
               <!-- PROJECT BUTTONS -->
               <div class="project-actions">
                 <a class="btn" href="index.html#works"> Back to Projects </a>
@@ -140,6 +181,7 @@
               </div>
             </div>
           </div>
+          <!-- END TOP TWO-COLUMN LAYOUT -->
 
           <!-- ==================================
                BOTTOM FULL-WIDTH SECTION

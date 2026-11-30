@@ -1867,3 +1867,211 @@ a.btn:visited {
     padding-top: 24px;
   }
 }
+
+/* =========================================
+   HUSKY UNITED IMAGE CAROUSEL
+   ========================================= */
+
+.hu-carousel {
+  width: 100%;
+  min-width: 0;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+/* Disable original project image hover effects */
+
+.project-visual.hu-carousel:hover {
+  transform: none;
+  box-shadow: var(--shadow-sm);
+}
+
+.project-visual.hu-carousel::after {
+  display: none;
+}
+
+.project-visual.hu-carousel:hover img {
+  transform: none;
+}
+
+/* Image container */
+
+.hu-carousel-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1.95 / 1;
+  overflow: hidden;
+  background: var(--bg);
+}
+
+/* Screenshot styling */
+
+.hu-carousel .hu-carousel-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.hu-carousel-image-enter {
+  animation: huImageFade 400ms ease;
+}
+
+/* Navigation controls */
+
+.hu-carousel-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px 14px;
+}
+
+/* Previous and next arrows */
+
+.hu-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  font-size: 1rem;
+  cursor: pointer;
+  transition:
+    background-color var(--transition),
+    color var(--transition);
+}
+
+.hu-arrow:hover {
+  background: var(--accent-hover);
+  color: #ffffff;
+}
+
+/* Navigation dots */
+
+.hu-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+}
+
+.hu-dot {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 28px;
+  padding: 0;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.hu-dot::after {
+  content: "";
+  width: 9px;
+  height: 9px;
+  background: var(--muted-text);
+  border-radius: 50%;
+  transition:
+    background-color 220ms ease,
+    transform 220ms ease;
+}
+
+.hu-dot.active::after {
+  background: var(--accent);
+  transform: scale(1.4);
+}
+
+.hu-dot:hover::after {
+  background: var(--accent);
+}
+
+/* Caption and autoplay controls */
+
+.hu-carousel-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 0 16px 14px;
+}
+
+#hu-caption {
+  color: var(--muted-text);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.hu-autoplay {
+  padding: 5px 10px;
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  font: inherit;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.hu-autoplay:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+/* Keyboard accessibility */
+
+.hu-carousel button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* Image transition */
+
+@keyframes huImageFade {
+  from {
+    opacity: 0.4;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* Mobile styling */
+
+@media (max-width: 699px) {
+  .hu-carousel-controls {
+    padding: 10px;
+  }
+
+  .hu-arrow {
+    width: 36px;
+    height: 36px;
+  }
+
+  .hu-carousel-footer {
+    padding: 0 12px 12px;
+  }
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .hu-carousel-image-enter {
+    animation: none;
+  }
+
+  .hu-carousel button {
+    transition: none;
+  }
+}
