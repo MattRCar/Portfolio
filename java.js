@@ -153,37 +153,37 @@ const huCarousel = document.getElementById("hu-carousel");
 if (huCarousel) {
   const huSlides = [
     {
-      src: "HU-Photos/husky-login.png",
+      src: "HU-Photos/Husky-login.png",
       title: "Sign In",
       alt: "Husky United sign-in page with account and guest browsing options",
     },
     {
-      src: "HU-Photos/husky-home.png",
+      src: "HU-Photos/Husky-home.png",
       title: "Home Dashboard",
       alt: "Husky United home dashboard displaying upcoming events, friend requests, and messages",
     },
     {
-      src: "HU-Photos/husky-events.png",
+      src: "HU-Photos/Husky-events.png",
       title: "Campus Events",
       alt: "Campus events page with category filters and event information cards",
     },
     {
-      src: "HU-Photos/husky-journal.png",
+      src: "HU-Photos/Husky-journal.png",
       title: "Personal Journal",
       alt: "Journal page with an entry form, privacy settings, and mood tracker",
     },
     {
-      src: "HU-Photos/husky-chats.png",
+      src: "HU-Photos/Husky-chats.png",
       title: "Public and Private Chats",
       alt: "Chat interface featuring interest-based public channels and private conversations",
     },
     {
-      src: "HU-Photos/husky-profile.png",
+      src: "HU-Photos/Husky-profile.png",
       title: "Student Profile",
       alt: "Guest preview of student profiles, interests, connections, and personal activity",
     },
     {
-      src: "HU-Photos/husky-map.png",
+      src: "HU-Photos/Husky-map.png",
       title: "Interactive Campus Map",
       alt: "Interactive UConn campus map displaying event locations and an event list",
     },
