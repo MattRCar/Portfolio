@@ -2,28 +2,28 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <link rel="stylesheet" href="style.css" />
 
-    <title>Project XXX — Matthew Carrillo</title>
+    <title>My Anime Watch List — Matthew Carrillo</title>
   </head>
 
   <body>
-    <!-- ================================
+    <!-- ========================================
          HEADER
-         ================================ -->
+         ======================================== -->
 
     <header class="site-header">
       <div class="container header-inner">
         <div class="brand">
-          <a href="index.html"> Matthew Carrillo </a>
+          <a href="index.html">Matthew Carrillo</a>
         </div>
 
         <button
           id="theme-toggle"
           class="theme-toggle"
+          type="button"
           aria-label="Toggle theme"
         >
           🌙
@@ -32,7 +32,10 @@
         <button
           id="nav-toggle"
           class="nav-toggle"
+          type="button"
           aria-label="Toggle navigation"
+          aria-controls="nav-links"
+          aria-expanded="false"
         >
           <span class="menu-icon" aria-hidden="true">
             <span></span>
@@ -42,13 +45,10 @@
         </button>
 
         <nav id="nav-links" class="nav-links">
-          <a href="index.html"> Home </a>
-
-          <a href="about.html"> About </a>
-
-          <a href="index.html#works"> Works </a>
-
-          <a href="index.html#contact"> Contact </a>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="index.html#works">Works</a>
+          <a href="index.html#contact">Contact</a>
 
           <a
             class="linkedin-link"
@@ -57,105 +57,153 @@
             rel="noopener noreferrer"
             aria-label="LinkedIn profile"
           >
-            <span aria-hidden="true"> in </span>
-
-            <span class="sr-only"> LinkedIn </span>
+            <span aria-hidden="true">in</span>
+            <span class="sr-only">LinkedIn</span>
           </a>
         </nav>
       </div>
     </header>
 
-    <!-- ================================
-         MAIN CONTENT
-         ================================ -->
+    <!-- ========================================
+         MAIN PROJECT CONTENT
+         ======================================== -->
 
     <main>
       <section class="section project-page">
         <div class="container">
-          <!-- Project Heading -->
+          <!-- PROJECT HEADING -->
           <div class="project-heading">
-            <h1>Project XXX</h1>
+            <span class="project-label">Mobile Application</span>
+
+            <h1>My Anime Watch List</h1>
+
+            <p class="project-subtitle">
+              A native mobile application designed to help anime fans discover,
+              explore, and organize their favorite anime series.
+            </p>
           </div>
 
-          <!-- TOP: IMAGE + PROJECT OVERVIEW -->
-          <div class="project-detail">
-            <!-- Left: Project Image -->
-            <div
-              class="project-photo-placeholder project-visual"
-              role="img"
-              aria-label="Project screenshot"
-            ></div>
+          <!-- ==================================
+               TOP TWO-COLUMN LAYOUT
+               ================================== -->
 
-            <!-- Right: Project Information -->
+          <div class="project-detail">
+            <!-- LEFT: ANIMATED PROJECT PREVIEW -->
+            <div class="project-visual project-gif">
+              <img
+                src="imgs/MyWatchList-Gif.gif"
+                alt="Animated mobile mockup demonstrating the My Anime Watch List app"
+              />
+            </div>
+
+            <!-- RIGHT: PROJECT OVERVIEW -->
             <div class="project-info">
               <h2>Project Overview</h2>
 
               <p class="project-blurb">
-                
+                A mobile application designed to make discovering and organizing
+                anime simple and intuitive.
               </p>
 
               <p>
-               
+                My Anime Watch List combines my personal interest in anime with
+                mobile application design and development. The application
+                features searchable anime listings, visual content cards, and a
+                personalized favorites section.
               </p>
 
+              <p>
+                I designed and developed the application using NativeScript,
+                focusing on mobile navigation, interactive components, and
+                creating a consistent user experience throughout the
+                application.
+              </p>
+
+              <!-- TECHNOLOGIES USED -->
+              <h3>Technologies Used</h3>
+
+              <ul class="tech-list">
+                <li class="tech-item">NativeScript</li>
+                <li class="tech-item">JavaScript</li>
+                <li class="tech-item">XML</li>
+                <li class="tech-item">CSS</li>
+                <li class="tech-item">REST API</li>
+                <li class="tech-item">Kitsune API</li>
+              </ul>
+
+              <!-- PROJECT BUTTONS -->
               <div class="project-actions">
                 <a class="btn" href="index.html#works"> Back to Projects </a>
-
-                <a
-                  class="btn project-live-btn"
-                  href="#"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  View Live Project
-                </a>
               </div>
             </div>
           </div>
+          <!-- END TOP TWO-COLUMN LAYOUT -->
 
-          <!-- BOTTOM: FULL-WIDTH PROJECT BREAKDOWN -->
+          <!-- ==================================
+               BOTTOM FULL-WIDTH SECTION
+               ================================== -->
           <div class="project-breakdown">
             <h2>Project Development & Process</h2>
 
             <h3>Planning & Design</h3>
             <p>
-              
+              The project began with the goal of creating a mobile application
+              that makes discovering and organizing anime simple. I designed the
+              interface around a card-based layout, clear navigation, and a
+              consistent visual identity. The use of anime cover artwork helps
+              users quickly recognize different series while browsing the
+              application.
             </p>
 
             <h3>Development & Implementation</h3>
             <p>
-             
+              I developed the application using NativeScript to create a native
+              mobile experience. The application was structured around three
+              main sections: Home, Favorites, and Settings. Development focused
+              on implementing dynamic anime listings, search functionality,
+              interactive favorites, and consistent navigation between
+              application screens.
             </p>
 
             <h3>Challenges & Solutions</h3>
             <p>
-             
+              A key design consideration was balancing the amount of information
+              displayed within the limited space of a mobile screen. I
+              implemented a two-column card layout, shortened descriptions, and
+              recognizable icons to maintain a clean interface without
+              overwhelming the user. Consistent navigation also makes moving
+              between different sections straightforward.
             </p>
 
             <h3>Final Outcome & Reflection</h3>
             <p>
-              
+              My Anime Watch List allowed me to expand my development skills
+              beyond traditional websites and gain experience with native mobile
+              application development. Working with NativeScript strengthened my
+              understanding of mobile interface design, application structure,
+              interactive functionality, and user experience. This project
+              demonstrates my ability to combine creative design with functional
+              mobile experiences.
             </p>
           </div>
         </div>
       </section>
     </main>
 
-    <!-- ================================
+    <!-- ========================================
          FOOTER
-         ================================ -->
+         ======================================== -->
 
     <footer class="site-footer">
       <div class="container">
-        ©
-        <span id="year"></span>
+        © <span id="year"></span>
         Matthew Carrillo — Coded with care.
       </div>
     </footer>
 
-    <!-- ================================
+    <!-- ========================================
          JAVASCRIPT
-         ================================ -->
+         ======================================== -->
 
     <script src="java.js"></script>
 
